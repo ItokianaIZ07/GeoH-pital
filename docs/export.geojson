@@ -1,0 +1,5912 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-06-22T10:11:30Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/7413664",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "CHRR Ambositra",
+        "operator:type": "public",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.2419797,
+          -20.5410148
+        ]
+      },
+      "id": "relation/7413664"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/8174987",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régionale de Bongolava",
+        "short_name": "CHRR Bongolava",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0485147,
+          -18.7732594
+        ]
+      },
+      "id": "relation/8174987"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/11226396",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régionale Alaotra Mangoro",
+        "note": "CHRR",
+        "operator:type": "public",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4243869,
+          -17.8356056
+        ]
+      },
+      "id": "relation/11226396"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/37800948",
+        "addr:city": "Antsirabe",
+        "alt_name": "CHRR Vakinankaratra",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Hopitaly Atsimo",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0279054,
+          -19.8724635
+        ]
+      },
+      "id": "way/37800948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/45980156",
+        "amenity": "hospital",
+        "name": "Centre Hospitalier de Soavinandriana",
+        "name:fr": "Centren Hospitalier Soavinandriana, HJRA",
+        "note": "Centre Hospitalier Universitaire (CHU)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5430317,
+          -18.8974332
+        ]
+      },
+      "id": "way/45980156"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/46330981",
+        "amenity": "hospital",
+        "name": "Cliniques privées de l'Eglise Luthérienne d'Ambohibao",
+        "note": "Sampanasa Loterana momba ny Fahasalamana (SALFA)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4762076,
+          -18.8510572
+        ]
+      },
+      "id": "way/46330981"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/46339571",
+        "alt_name": "CHRD Ambohidroa",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hopital Ambohidroa",
+        "note": "Centre hospitalier de district niveau I (CHD1)",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4864272,
+          -18.8554187
+        ]
+      },
+      "id": "way/46339571"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/47471585",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hôpital Joseph Ravoahangy-Andrianavalona",
+        "name:etymology:wikidata": "Q31361889",
+        "operator:type": "public",
+        "short_name": "CHUJRA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5184742,
+          -18.9199041
+        ]
+      },
+      "id": "way/47471585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/53578987",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Universitaire de Toamasina",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4171646,
+          -18.1424549
+        ]
+      },
+      "id": "way/53578987"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/70246948",
+        "alt_name": "CHU Fenoarivo",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hopital de Fenoarivo",
+        "note": "Centre Hospitalier Universitaire (CHU)",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4351836,
+          -18.9367812
+        ]
+      },
+      "id": "way/70246948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/70253166",
+        "amenity": "hospital",
+        "name": "Hôpital luthérien des 67ha",
+        "note": "Sampanasa Loteriana momba ny Fahasalamana (SALFA)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5073302,
+          -18.9078277
+        ]
+      },
+      "id": "way/70253166"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/136493017",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHD II Moramanga",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.2379373,
+          -18.948243
+        ]
+      },
+      "id": "way/136493017"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/136493753",
+        "amenity": "hospital",
+        "name": "SSD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.2365548,
+          -18.9482282
+        ]
+      },
+      "id": "way/136493753"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/169526134",
+        "amenity": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0561248,
+          -15.6723554
+        ]
+      },
+      "id": "way/169526134"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/183206349",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHD I Befandriana Nord",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5398446,
+          -15.2552771
+        ]
+      },
+      "id": "way/183206349"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/191358920",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0425872,
+          -19.8757969
+        ]
+      },
+      "id": "way/191358920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/192637580",
+        "alt_name": "CHRD Nosy Be",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hopitalibe",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.2646874,
+          -13.4005084
+        ]
+      },
+      "id": "way/192637580"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/200503090",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Universitaire",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2967445,
+          -12.2689495
+        ]
+      },
+      "id": "way/200503090"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/206329817",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Dispensaire Havozo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5318779,
+          -18.913626
+        ]
+      },
+      "id": "way/206329817"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208784756",
+        "alt_name": "CHU Tanambao",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hopitaliben'i Toliara",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6760987,
+          -23.3521402
+        ]
+      },
+      "id": "way/208784756"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209000482",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHD I Bekily",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.3182221,
+          -24.2203455
+        ]
+      },
+      "id": "way/209000482"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/230481189",
+        "alt_name": "CHRR Fort Dauphin",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Hospital Philbert Tsiranana",
+        "operator:type": "public",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.981496,
+          -25.0230119
+        ]
+      },
+      "id": "way/230481189"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/230681036",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hôpital Mahabibo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3179794,
+          -15.715162
+        ]
+      },
+      "id": "way/230681036"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/230685209",
+        "amenity": "hospital",
+        "barrier": "fence",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "loc_name": "Androva",
+        "name": "Centre Hospitalier Universitaire Zafisaona Gabriel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3044448,
+          -15.7169076
+        ]
+      },
+      "id": "way/230685209"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/232709139",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Hôpital Privé Rio Tinto",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9444151,
+          -25.0259779
+        ]
+      },
+      "id": "way/232709139"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/232969513",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0425077,
+          -19.8760812
+        ]
+      },
+      "id": "way/232969513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/245987956",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régional Antsohihy",
+        "short_name": "CHRR Antsohihy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9842917,
+          -14.8742474
+        ]
+      },
+      "id": "way/245987956"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/246138550",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.98465,
+          -14.8804249
+        ]
+      },
+      "id": "way/246138550"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/266763590",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Hôpital des Enfants",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5231654,
+          -18.9067391
+        ]
+      },
+      "id": "way/266763590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/299168040",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Mananjary",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3550975,
+          -21.2135488
+        ]
+      },
+      "id": "way/299168040"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/310350947",
+        "addr:street": "Rabearivelo",
+        "amenity": "hospital",
+        "building": "yes",
+        "email": "cms.tananarive@gmail.com",
+        "healthcare": "hospital",
+        "name:fr": "Centre médico-social de l'ambassade de France",
+        "opening_hours": "Mo-Fr 07:30-12:30, 13:30-16:30; Sa 07:30-12:30, 13:30-15:00",
+        "phone": "22-236-62",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5232188,
+          -18.9095892
+        ]
+      },
+      "id": "way/310350947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313379021",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Maternité Befelatanana",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5228938,
+          -18.9193613
+        ]
+      },
+      "id": "way/313379021"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313379023",
+        "amenity": "hospital",
+        "building": "hospital",
+        "name": "Centre de Stomatologie de Befelatanana",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5224638,
+          -18.9192098
+        ]
+      },
+      "id": "way/313379023"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/315568291",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5421221,
+          -18.9077812
+        ]
+      },
+      "id": "way/315568291"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/315568292",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5418602,
+          -18.9077502
+        ]
+      },
+      "id": "way/315568292"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/315568312",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5420773,
+          -18.9080813
+        ]
+      },
+      "id": "way/315568312"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/322356301",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/CHRR_Manakara.jpg",
+        "name": "Centre Hospitalier de Référence Régional Manakara",
+        "operator:type": "public",
+        "short_name": "CHRR Manakara",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.0107444,
+          -22.1408711
+        ]
+      },
+      "id": "way/322356301"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/351955424",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Mère Thérésa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3179068,
+          -15.7004377
+        ]
+      },
+      "id": "way/351955424"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/352033865",
+        "amenity": "hospital",
+        "building": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Amadia Annexe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5311384,
+          -18.9112139
+        ]
+      },
+      "id": "way/352033865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/363366894",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "loc_name": "Hopitaliben'i Fianarantsoa",
+        "name": "Centre Hospitalier Universitaire Tambohobe",
+        "operator:type": "public",
+        "short_name": "CHU Tambohobe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0860273,
+          -21.4447324
+        ]
+      },
+      "id": "way/363366894"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/375504899",
+        "amenity": "hospital",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8076957,
+          -19.894493
+        ]
+      },
+      "id": "way/375504899"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/390572669",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "emergency",
+        "name": "Dispensaire ECAR",
+        "source": "Bing;local knowledge",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.2195283,
+          -21.5907208
+        ]
+      },
+      "id": "way/390572669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/392600712",
+        "amenity": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5422001,
+          -18.9171484
+        ]
+      },
+      "id": "way/392600712"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/401337561",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopitaly Kely",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4086494,
+          -18.1533743
+        ]
+      },
+      "id": "way/401337561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/402127054",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique des sœurs Ankadifotsy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5273928,
+          -18.8963414
+        ]
+      },
+      "id": "way/402127054"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/402885230",
+        "addr:street": "Làlana Nanisana",
+        "amenity": "hospital",
+        "email": "laraoswaldo@yahoo.com",
+        "name": "CMA",
+        "name:en": "Systeme Medical Adventiste",
+        "name:nl": "Adventisten medisch centrum",
+        "phone": "+261202252652",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.563,
+          -18.8942849
+        ]
+      },
+      "id": "way/402885230"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/403090829",
+        "amenity": "hospital",
+        "building": "yes",
+        "health_facility:type": "dispensary",
+        "name": "Dispensaire Batista Biblika",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8113247,
+          -19.5818393
+        ]
+      },
+      "id": "way/403090829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/424878900",
+        "amenity": "hospital",
+        "building": "yes",
+        "health_facility:type": "dispensary",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8061145,
+          -19.8945923
+        ]
+      },
+      "id": "way/424878900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/434720848",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.3064658,
+          -12.2819913
+        ]
+      },
+      "id": "way/434720848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/442882198",
+        "amenity": "hospital",
+        "health_facility:type": "dispensary",
+        "healthcare": "hospital",
+        "name": "SMIDS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2964819,
+          -12.2875804
+        ]
+      },
+      "id": "way/442882198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/448320753",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régional Itasy",
+        "operator:type": "public",
+        "short_name": "CHRR Itasy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9068578,
+          -18.95515
+        ]
+      },
+      "id": "way/448320753"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/480497645",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hôpital Médico-chirurgical SALFA Sambava",
+        "operator": "FLM",
+        "operator:type": "religious",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.1745167,
+          -14.2718112
+        ]
+      },
+      "id": "way/480497645"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/481823891",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Polyclinique Universitaire NEXT",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.3014752,
+          -12.3193844
+        ]
+      },
+      "id": "way/481823891"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/497105553",
+        "amenity": "hospital",
+        "building": "yes",
+        "health_facility:type": "dispensary",
+        "name": "Dispensaire Vatomandry",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.9797254,
+          -19.3312401
+        ]
+      },
+      "id": "way/497105553"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/531936220",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Centre de Protection Civile",
+        "operator": "Communauté urbaine de Brickaville",
+        "source": "PHF - Saint-Etienne",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.0759567,
+          -18.8237064
+        ]
+      },
+      "id": "way/531936220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/533621656",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2965224,
+          -12.2685747
+        ]
+      },
+      "id": "way/533621656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/541536023",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "loc_name": "Hopitaliben'Antsiranana",
+        "name": "Centre Hospitalier Universitaire de Place Kabary Antsiranana",
+        "operator:type": "public",
+        "short_name": "CHUPKA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2970965,
+          -12.2686515
+        ]
+      },
+      "id": "way/541536023"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/542990667",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Complexe Mère Enfant",
+        "note": "maternité",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3049486,
+          -15.7167197
+        ]
+      },
+      "id": "way/542990667"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/542990668",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Complexe Mère Enfant",
+        "note": "maternité",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3049951,
+          -15.7166764
+        ]
+      },
+      "id": "way/542990668"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/554641743",
+        "alt_name": "CHU Andohatapenaka",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hôpitaly Manarapenitra",
+        "name:fr": "Hôpital Manara-Penitra",
+        "name:mg": "Hôpitaly Manarapenitra",
+        "operator": "Ministère de la Santé",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4908983,
+          -18.8898674
+        ]
+      },
+      "id": "way/554641743"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/567916083",
+        "amenity": "hospital",
+        "health_person:type": "witchdoctor",
+        "landuse": "religious",
+        "medical_system:malagasy": "yes",
+        "operator": "FJKM",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8576251,
+          -19.5517273
+        ]
+      },
+      "id": "way/567916083"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/570703415",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de District Niveau II Mahanoro",
+        "operator:type": "public",
+        "short_name": "CHD II Mahanoro",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8075317,
+          -19.8941562
+        ]
+      },
+      "id": "way/570703415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/570750513",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5641046,
+          -18.9168393
+        ]
+      },
+      "id": "way/570750513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573595403",
+        "amenity": "hospital",
+        "building": "yes",
+        "health_facility:type": "dispensary",
+        "name": "Case de santé",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.7772416,
+          -19.602534
+        ]
+      },
+      "id": "way/573595403"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/578820196",
+        "addr:fokontany": "Tsaramandroso Ambony",
+        "addr:housenumber": "49",
+        "addr:street": "Boulevard Marcoz",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Clinique Médico Chirurgicale",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.314513,
+          -15.7106623
+        ]
+      },
+      "id": "way/578820196"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/585617170",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Centre de santé Ambila Lemaitso",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.1539845,
+          -18.8418903
+        ]
+      },
+      "id": "way/585617170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/595555421",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Service de Santé de District Mitsinjo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8712858,
+          -16.008546
+        ]
+      },
+      "id": "way/595555421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/606085873",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "layer": "-1",
+        "name": "Orthodoxe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5671536,
+          -18.9604259
+        ]
+      },
+      "id": "way/606085873"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/616734902",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Angeline Medical Institute"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5172775,
+          -18.9087993
+        ]
+      },
+      "id": "node/616734902"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/650044558",
+        "amenity": "hospital",
+        "building": "yes",
+        "description": "Hopital bloc opératoire",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.852505,
+          -16.995347
+        ]
+      },
+      "id": "way/650044558"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/650044559",
+        "amenity": "hospital",
+        "building": "yes",
+        "description": "Hopital Bloc Opératoire",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.8523535,
+          -16.9953766
+        ]
+      },
+      "id": "way/650044559"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/650044561",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.8520799,
+          -16.9947943
+        ]
+      },
+      "id": "way/650044561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/650085085",
+        "addr:city": "Sainte Marie",
+        "addr:housenumber": "Ecole privée Saint Joseph",
+        "addr:postcode": "515",
+        "addr:street": "Saint Joseph",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.8533742,
+          -17.0056731
+        ]
+      },
+      "id": "way/650085085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/663455768",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hôpital de Soalala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.3258722,
+          -16.1022947
+        ]
+      },
+      "id": "node/663455768"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/671507412",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Hôpital de Fénérive-Est"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4198526,
+          -17.3820097
+        ]
+      },
+      "id": "node/671507412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/721751405",
+        "amenity": "hospital",
+        "name": "Hoptital d'Ambohimiandra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5434822,
+          -18.9304218
+        ]
+      },
+      "id": "node/721751405"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/746628764",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatrics",
+        "name": "Meva medical service & Meva nursery",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4737566,
+          -18.8553857
+        ]
+      },
+      "id": "way/746628764"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/747088670",
+        "amenity": "hospital",
+        "name": "Hopitaly Isoavina",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9139466,
+          -20.3835099
+        ]
+      },
+      "id": "way/747088670"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/764133258",
+        "amenity": "hospital",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.608069,
+          -12.8926444
+        ]
+      },
+      "id": "way/764133258"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800409207",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hôpital Général de Befelatanana",
+        "operator:type": "public",
+        "short_name": "CHUJRB",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5230979,
+          -18.9212827
+        ]
+      },
+      "id": "way/800409207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800413370",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Établissement universitaire de soins et de santé publique d'Analakely",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5240237,
+          -18.9042232
+        ]
+      },
+      "id": "way/800413370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800417360",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Saint-Paul Ambatoroka",
+        "operator:type": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5450369,
+          -18.9225807
+        ]
+      },
+      "id": "way/800417360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800419182",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hopital Itaosy",
+        "note": "Centre Hospitalier de District niveau 2 (CHD 2)",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4663949,
+          -18.9226753
+        ]
+      },
+      "id": "way/800419182"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800628984",
+        "amenity": "hospital",
+        "check_date": "2026-03-18",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "clinic",
+        "name": "Centre AMADIA",
+        "short_name": "AMADIA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5310121,
+          -18.9083277
+        ]
+      },
+      "id": "way/800628984"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800629688",
+        "amenity": "hospital",
+        "email": "santeplus@moov.mg",
+        "fax": "020 44 490 51",
+        "healthcare": "hospital",
+        "name": "Clinique Santé Plus",
+        "phone": "032 02 458 58 ; 020 44 498 51",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0297591,
+          -19.8635238
+        ]
+      },
+      "id": "way/800629688"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800630123",
+        "addr:city": "Antsiranana",
+        "alt_name": "CHU Tanambao I",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hopitaly Manarapenitra",
+        "note": "Hôpital Manarapenitra",
+        "operator": "Ministère de la Santé Publique",
+        "operator:type": "government",
+        "operator:wikidata": "Q50037306",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2936739,
+          -12.2851342
+        ]
+      },
+      "id": "way/800630123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800630967",
+        "alt_name": "CHU Mahavoky Atsimo",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Hopitaly Manarapenitra",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3096527,
+          -15.7060924
+        ]
+      },
+      "id": "way/800630967"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800631571",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Luthérienne",
+        "operator": "FLM",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.371336,
+          -15.7122825
+        ]
+      },
+      "id": "way/800631571"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800631693",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "operator": "Marie Stopes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9887327,
+          -14.8775046
+        ]
+      },
+      "id": "way/800631693"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800632293",
+        "addr:city": "Antananarivo",
+        "addr:housename": "Bâtiment OSTIE",
+        "addr:postcode": "101",
+        "addr:street": "Route du Pape",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "OSTIE Anosivavaka",
+        "note": "Organnisation Sanitaire Tananarivienne Inter Entreprise",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5071268,
+          -18.8758048
+        ]
+      },
+      "id": "way/800632293"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800634033",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régional de Maevatanàna",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8324677,
+          -16.9507508
+        ]
+      },
+      "id": "way/800634033"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800634980",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "health_facility:MG": "CHRD",
+        "health_facility:type": "health_centre",
+        "healthcare": "hospital",
+        "name": "Centre de Santé de Base Niveau II Brickaville & Centre Hospitalier de District Niveau II Brickaville",
+        "operator:type": "public",
+        "short_name": "CSB II & CHRD II Brickaville",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.0723527,
+          -18.8182361
+        ]
+      },
+      "id": "way/800634980"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800636490",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sampan'asa Loterana Momba ny Fahasalamana Ivory Atsimo",
+        "operator": "FLM",
+        "operator:type": "religious",
+        "short_name": "SALFA Ivory Atsimo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0933296,
+          -21.451473
+        ]
+      },
+      "id": "way/800636490"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800636650",
+        "amenity": "hospital",
+        "dispensing": "yes",
+        "electricity": "grid",
+        "emergency": "yes",
+        "health_amenity:type": "emergency_department;imaging_equipment;operating_theater",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Universitaire Andrainjato",
+        "operational_status": "operational",
+        "operator:type": "public",
+        "short_name": "CHU Andrainjato",
+        "water_source": "powered_pump",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1103014,
+          -21.4619314
+        ]
+      },
+      "id": "way/800636650"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800644761",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Universitaire Anosiala",
+        "name:zh": "中国援马达加斯加医院",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4214249,
+          -18.7954785
+        ]
+      },
+      "id": "way/800644761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800650508",
+        "addr:postcode": "501",
+        "amenity": "hospital",
+        "email": "chu.morafeno@gmail.com",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "CHU Morafeno",
+        "name:fr": "Manarapenitra CHU Morafeno",
+        "opening_hours": "24/7",
+        "operator:type": "public",
+        "phone": "0205334394",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4052963,
+          -18.1361414
+        ]
+      },
+      "id": "way/800650508"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800685616",
+        "addr:housenumber": "1HOPITAL",
+        "addr:street": "RN 13 and to Sarisambo",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:en": "Manambaro Lutheran Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8106159,
+          -25.034446
+        ]
+      },
+      "id": "way/800685616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800686939",
+        "addr:street": "Route Anjanamasina",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name:en": "Chinese medical team",
+        "name:fr": "L’équipe médicale chinoise",
+        "name:zh": "中国医疗队Chinese medical team",
+        "opening_hours": "24/7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4202185,
+          -18.7951392
+        ]
+      },
+      "id": "way/800686939"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800688236",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Henintsoa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8526701,
+          -22.3406922
+        ]
+      },
+      "id": "way/800688236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800688909",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:fr": "OMSI",
+        "short_name": "OMSI",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4087696,
+          -18.1547099
+        ]
+      },
+      "id": "way/800688909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800689744",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Cabinet Médical Bluestar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3356714,
+          -18.9818118
+        ]
+      },
+      "id": "way/800689744"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800690151",
+        "amenity": "hospital",
+        "health_facility:type": "clinic",
+        "healthcare": "hospital",
+        "name": "Clinique Imaho 3A",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5511695,
+          -18.8713346
+        ]
+      },
+      "id": "way/800690151"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800691161",
+        "addr:city": "Ifanadiana",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "healthcare:speciality": "radiology;biology;surgery",
+        "name": "CHRD Ifanadiana",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6247037,
+          -21.306128
+        ]
+      },
+      "id": "way/800691161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800691942",
+        "amenity": "hospital",
+        "description": "echographie",
+        "healthcare": "hospital",
+        "name": "Cabinet medical Aina",
+        "phone": "+261349013900",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5336988,
+          -18.9356909
+        ]
+      },
+      "id": "way/800691942"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800692971",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopital psychiatrique Anjanamasinaa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4207509,
+          -18.7981171
+        ]
+      },
+      "id": "way/800692971"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800693775",
+        "alt_name": "CHRD Soanierana Ivongo",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hôpital de Soanierana Ivongo",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5876313,
+          -16.920997
+        ]
+      },
+      "id": "way/800693775"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800701934",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Ankazobe",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1187465,
+          -18.3179188
+        ]
+      },
+      "id": "way/800701934"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800705000",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Saint François d'Assise",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.548739,
+          -19.6854894
+        ]
+      },
+      "id": "way/800705000"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800705281",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Bejofo Mahitsy",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3411806,
+          -18.7249684
+        ]
+      },
+      "id": "way/800705281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/800706383",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre de Santé Rurale Soavimbahoaka",
+        "operator": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.4809131,
+          -22.3396652
+        ]
+      },
+      "id": "way/800706383"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/802126998",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Ranohira",
+        "short_name": "CHRD Ranohira",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.4131062,
+          -22.5579495
+        ]
+      },
+      "id": "way/802126998"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/818134711",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Nosy Varika",
+        "operator:type": "public",
+        "short_name": "CHRD Nosy Varika",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5349731,
+          -20.5884916
+        ]
+      },
+      "id": "way/818134711"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/818642922",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Fondation Médicale Ampasimanjeva",
+        "operator": "Fondation Akbaraly",
+        "operator:type": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.0441684,
+          -21.7426689
+        ]
+      },
+      "id": "way/818642922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/837430756",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Betafo",
+        "operator:type": "public",
+        "short_name": "CHRD Betafo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8565949,
+          -19.8354104
+        ]
+      },
+      "id": "way/837430756"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/864067489",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD II Fandriana",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3828001,
+          -20.2490953
+        ]
+      },
+      "id": "way/864067489"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/881694304",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "loc_name": "Hopitaly Manara-penitra",
+        "name": "Centre Hospitalier de Référence de District d'Ambato Boeny",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.7191579,
+          -16.4699396
+        ]
+      },
+      "id": "way/881694304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/951495678",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médico Social GN",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5279298,
+          -18.9235724
+        ]
+      },
+      "id": "way/951495678"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/958569279",
+        "amenity": "hospital",
+        "name": "Hopitale Adventiste Andapa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.6550395,
+          -14.6453546
+        ]
+      },
+      "id": "way/958569279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/975928633",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Niveau 2 Andapa",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.6531894,
+          -14.6648525
+        ]
+      },
+      "id": "way/975928633"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1002966358",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre de Soins et de Santé",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5455495,
+          -18.8995402
+        ]
+      },
+      "id": "way/1002966358"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1043340370",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Vohémar",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.9976937,
+          -13.3634952
+        ]
+      },
+      "id": "way/1043340370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1043417450",
+        "addr:city": "Fandriana",
+        "addr:postcode": "308",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "2",
+        "healthcare": "hospital",
+        "name": "SALFA",
+        "operator": "Eglise Luthérien",
+        "source": "local knowledge",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3748595,
+          -20.2318648
+        ]
+      },
+      "id": "way/1043417450"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1043652832",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régional Sambava",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.1342791,
+          -14.2652409
+        ]
+      },
+      "id": "way/1043652832"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1104051095",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Analaroa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7089814,
+          -18.4129121
+        ]
+      },
+      "id": "way/1104051095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1104083871",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Sainte Marie",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.852183,
+          -16.9950039
+        ]
+      },
+      "id": "way/1104083871"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1104101369",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District de Fenoarivobe",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.5644078,
+          -18.4526574
+        ]
+      },
+      "id": "way/1104101369"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1104127661",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD II Anosy Avaratra",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5600683,
+          -18.8184952
+        ]
+      },
+      "id": "way/1104127661"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1104391050",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Bongatsara",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5446212,
+          -19.0297997
+        ]
+      },
+      "id": "way/1104391050"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1158505143",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Niveau II de Marovoay",
+        "operator:type": "public",
+        "short_name": "CHRD II Marovoay",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.647719,
+          -16.1116578
+        ]
+      },
+      "id": "way/1158505143"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1160448185",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Vohibato",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1647988,
+          -21.6432712
+        ]
+      },
+      "id": "way/1160448185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1176849264",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District de Morafenobe",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.9233425,
+          -17.8145051
+        ]
+      },
+      "id": "way/1176849264"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1182013731",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopitaly SALFA Vangaindrano",
+        "operator": "FLM",
+        "operator:type": "religious",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.607763,
+          -23.3476635
+        ]
+      },
+      "id": "way/1182013731"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1182013741",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/CHRD_Vangaindrano.jpg",
+        "name": "Centre Hospitalier de Référence de District Niveau II Vangaindrano",
+        "operator:type": "public",
+        "short_name": "CHRD II Vangaindrano",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6066247,
+          -23.3521754
+        ]
+      },
+      "id": "way/1182013741"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1182218155",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hôpital Sainte Anne",
+        "operator": "EKAR",
+        "operator:type": "religious",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3008521,
+          -21.2313521
+        ]
+      },
+      "id": "way/1182218155"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1184522926",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de District Ankiboka",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.2216362,
+          -21.1022795
+        ]
+      },
+      "id": "way/1184522926"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1184599660",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence du District Niveau II Faratsiho",
+        "operator:type": "public",
+        "short_name": "CHRD II Faratsiho",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9499191,
+          -19.4022617
+        ]
+      },
+      "id": "way/1184599660"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1184663368",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Antsalova",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.62353,
+          -18.6771504
+        ]
+      },
+      "id": "way/1184663368"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1185285509",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Ambatolampy",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4321634,
+          -19.3750019
+        ]
+      },
+      "id": "way/1185285509"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1185498433",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD II Ambalavao",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9466314,
+          -21.8362666
+        ]
+      },
+      "id": "way/1185498433"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1185504844",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Ambatofinandrahana",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8016636,
+          -20.5536671
+        ]
+      },
+      "id": "way/1185504844"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1185509662",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CSB II Ambovombe Centre & CHRD Manandriana",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0768588,
+          -20.7772125
+        ]
+      },
+      "id": "way/1185509662"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1185554089",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD II Andilamena",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5723763,
+          -17.0102946
+        ]
+      },
+      "id": "way/1185554089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186437742",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Niveau I Alphonse Levy Vavatenina",
+        "operator:type": "public",
+        "short_name": "CHRD I Alphonse Levy Vavatenina",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2004949,
+          -17.4655459
+        ]
+      },
+      "id": "way/1186437742"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186446100",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Maroantsetra",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.733176,
+          -15.4377437
+        ]
+      },
+      "id": "way/1186446100"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186539757",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Antanifotsy",
+        "operator:type": "public",
+        "short_name": "CHRD Antanifotsy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3218391,
+          -19.6637609
+        ]
+      },
+      "id": "way/1186539757"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186545233",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Arivonimamo",
+        "operator:type": "public",
+        "short_name": "CHRD Arivonimamo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1808078,
+          -19.0115684
+        ]
+      },
+      "id": "way/1186545233"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186548723",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD II Soavinandriana Itasy",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.7423513,
+          -19.1657575
+        ]
+      },
+      "id": "way/1186548723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1186897880",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de District Niveau II Marolambo",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.1332345,
+          -20.0494527
+        ]
+      },
+      "id": "way/1186897880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1187375278",
+        "alt_name": "CHRD Port-Bergé",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hopitaly Be",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6255071,
+          -15.5650545
+        ]
+      },
+      "id": "way/1187375278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1187379523",
+        "alt_name": "CHRD Mandritsara",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Hopitaly Be",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8278435,
+          -15.8396771
+        ]
+      },
+      "id": "way/1187379523"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1187412284",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Manankavaly",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7055241,
+          -18.8399868
+        ]
+      },
+      "id": "way/1187412284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1189782422",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Domaine hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9695799,
+          -15.3683842
+        ]
+      },
+      "id": "way/1189782422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1189783919",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9694287,
+          -15.3686674
+        ]
+      },
+      "id": "way/1189783919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1189783996",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Pharmacie",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9698706,
+          -15.3684205
+        ]
+      },
+      "id": "way/1189783996"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1189784133",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Habitation de Madecin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9698594,
+          -15.368248
+        ]
+      },
+      "id": "way/1189784133"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1241272302",
+        "addr:city": "Ambovombe",
+        "addr:postcode": "614",
+        "alt_name": "Hôpital Monja Jaona",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régionale Androy",
+        "short_name": "CHRR Androy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0845304,
+          -25.177902
+        ]
+      },
+      "id": "way/1241272302"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1395959601",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopitaly Salfa Ankaramalaza",
+        "operator": "FLM",
+        "operator:type": "religious",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7393642,
+          -22.2445407
+        ]
+      },
+      "id": "way/1395959601"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1409945014",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSB II Ambohimalaza",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.6369117,
+          -18.8961118
+        ]
+      },
+      "id": "way/1409945014"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1451392569",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:fr": "Centre hospitalier universitaire mère-enfant Ambohimiandra",
+        "name:mg": "Hôpitaly Reny-Zaza Ambohimiandra",
+        "operator": "Diresction régionale de la Santé publique - Analamanga",
+        "operator:type": "public/government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.543538,
+          -18.9304799
+        ]
+      },
+      "id": "way/1451392569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1451667843",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:fr": "Centre Hospitalier Anti-Pesteux Ambohimiandra",
+        "operator": "Direction régionale de la Santé publique - Analamanga",
+        "operator:type": "public/government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5438956,
+          -18.9301069
+        ]
+      },
+      "id": "way/1451667843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1528411568",
+        "amenity": "hospital",
+        "name": "Dispensaire Salary Bay",
+        "source": "Mapbox Satellite",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.2865324,
+          -22.5563218
+        ]
+      },
+      "id": "way/1528411568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2391522904",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "note": "Bâtiment principal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3052907,
+          -15.7165568
+        ]
+      },
+      "id": "node/2391522904"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2430137856",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3478284,
+          -13.4427462
+        ]
+      },
+      "id": "node/2430137856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4360144272",
+        "amenity": "hospital",
+        "name": "Dispensaire"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3285816,
+          -14.8355601
+        ]
+      },
+      "id": "node/4360144272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4587769790",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopitaly Loterana Andranomadio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0317008,
+          -19.8639262
+        ]
+      },
+      "id": "node/4587769790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4671059254",
+        "amenity": "hospital",
+        "fixme": "check location",
+        "name": "Vezo Hopital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.2402844,
+          -22.0766435
+        ]
+      },
+      "id": "node/4671059254"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4875413446",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Tanzimoha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8488568,
+          -22.341948
+        ]
+      },
+      "id": "node/4875413446"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4896455021",
+        "addr:housenumber": "1",
+        "addr:postcode": "101",
+        "addr:street": "Patrice Lumumba",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:fr": "Croix Rouge Malagasy",
+        "opening_hours": "Mo-Fr 08:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5227739,
+          -18.906817
+        ]
+      },
+      "id": "node/4896455021"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5203765810",
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1105907,
+          -21.4620967
+        ]
+      },
+      "id": "node/5203765810"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5248407943",
+        "amenity": "hospital",
+        "name": "Polyclinique d'Ilafy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5502658,
+          -18.854653
+        ]
+      },
+      "id": "node/5248407943"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5249769022",
+        "addr:street": "Boulevard Sylvain Roux",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:fr": "La Dispensaire"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.294032,
+          -12.2833363
+        ]
+      },
+      "id": "node/5249769022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5501788098",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hosptalier de Référence du District du Vatomandry",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.9799818,
+          -19.330461
+        ]
+      },
+      "id": "node/5501788098"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5553415266",
+        "amenity": "hospital",
+        "health_facility:type": "clinic",
+        "name": "Clinique Marie Stella"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5501267,
+          -18.873266
+        ]
+      },
+      "id": "node/5553415266"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5749216079",
+        "amenity": "hospital",
+        "name": "Service Médical Inter Entreprises"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0425665,
+          -19.8758464
+        ]
+      },
+      "id": "node/5749216079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5841547590",
+        "amenity": "hospital",
+        "health_facility:type": "clinic",
+        "name": "Clinique Fidy",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5391722,
+          -18.8893326
+        ]
+      },
+      "id": "node/5841547590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6482670316",
+        "amenity": "hospital",
+        "name": "Blue star"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4297762,
+          -17.8259169
+        ]
+      },
+      "id": "node/6482670316"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6574709629",
+        "amenity": "hospital",
+        "health_facility:MG": "CSB2",
+        "healthcare": "doctor",
+        "name": "CSB II de Saint-Augustin",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.762153,
+          -23.5517672
+        ]
+      },
+      "id": "node/6574709629"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6576246269",
+        "addr:city": "Saint Augustin",
+        "addr:postcode": "602",
+        "addr:street": "Nantsono",
+        "amenity": "hospital",
+        "healthcare": "birthing_centre",
+        "healthcare:speciality": "general",
+        "name": "Matérnité"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.7621402,
+          -23.5516195
+        ]
+      },
+      "id": "node/6576246269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6679524325",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier Régional de Référence Maintirano",
+        "operator:type": "public",
+        "short_name": "CHRR Maintirano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0229249,
+          -18.0618968
+        ]
+      },
+      "id": "node/6679524325"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6785763444",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régional de Farafangana",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8304779,
+          -22.8226096
+        ]
+      },
+      "id": "node/6785763444"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7502826642",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régionale Ihosy",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1316048,
+          -22.4033564
+        ]
+      },
+      "id": "node/7502826642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7554433938",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Ikalamavony",
+        "operator:type": "public",
+        "short_name": "CHRD Ikalamavony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.5972649,
+          -21.1635911
+        ]
+      },
+      "id": "node/7554433938"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7613792685",
+        "amenity": "hospital",
+        "name:fr": "CSB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.9119952,
+          -16.9292058
+        ]
+      },
+      "id": "node/7613792685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7877367365",
+        "amenity": "hospital",
+        "health_facility:MG": "CHU",
+        "healthcare": "hospital",
+        "name": "CHU Mitsinjo Betanimena"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6821778,
+          -23.3357279
+        ]
+      },
+      "id": "node/7877367365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8208768972",
+        "amenity": "hospital",
+        "name": "BMH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.671233,
+          -23.346153
+        ]
+      },
+      "id": "node/8208768972"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8428685417",
+        "amenity": "hospital",
+        "name:en": "C.S.B II Manompana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.7489092,
+          -16.6894856
+        ]
+      },
+      "id": "node/8428685417"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8636154475",
+        "amenity": "hospital",
+        "name": "Hôpital Saint Jean Paul II"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3646097,
+          -15.7157599
+        ]
+      },
+      "id": "node/8636154475"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8856194317",
+        "amenity": "hospital",
+        "name:fr": "CSB 2 Anjiro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9726527,
+          -18.8970082
+        ]
+      },
+      "id": "node/8856194317"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9354766663",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Morombe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3659306,
+          -21.7407407
+        ]
+      },
+      "id": "node/9354766663"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9396851017",
+        "amenity": "hospital",
+        "name": "Sri Lanka - Mada - Hospital Ilakaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.2238876,
+          -22.6949867
+        ]
+      },
+      "id": "node/9396851017"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9446362317",
+        "addr:housenumber": "Lot VD5 bis",
+        "addr:postcode": "101",
+        "addr:street": "Ambatoroka",
+        "amenity": "hospital",
+        "email": "madagascar@dragarwal.com",
+        "name:en": "Dr. Agarwal's Eye Hospital",
+        "name:fr": "Centre de santé oculaire. Clinique des yeux",
+        "phone": "+261344974052",
+        "website": "https://www.dragarwal.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5411749,
+          -18.9203881
+        ]
+      },
+      "id": "node/9446362317"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9503998917",
+        "amenity": "hospital",
+        "name:fr": "Village VOARA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4899968,
+          -18.8883977
+        ]
+      },
+      "id": "node/9503998917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9518382835",
+        "amenity": "hospital",
+        "name": "Service de District de la Santé Publique Toliara 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6747101,
+          -23.3519854
+        ]
+      },
+      "id": "node/9518382835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9518382836",
+        "amenity": "hospital",
+        "name": "Hôpital Medico-chirurgical SALFA Tanambao Toliara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6713051,
+          -23.3527201
+        ]
+      },
+      "id": "node/9518382836"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9518395842",
+        "amenity": "hospital",
+        "email": "omit@moov.mg",
+        "name": "Organisation Médicale Interentreprises Toliara",
+        "phone": "9492030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6741122,
+          -23.3457666
+        ]
+      },
+      "id": "node/9518395842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9518799136",
+        "addr:street": "RN7",
+        "amenity": "hospital",
+        "name": "Clinique Saint Luc",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6886007,
+          -23.3611611
+        ]
+      },
+      "id": "node/9518799136"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9684949304",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopitaly Vaovao Mahafaly",
+        "operator:type": "religious"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8289101,
+          -15.8277434
+        ]
+      },
+      "id": "node/9684949304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9869252918",
+        "amenity": "hospital",
+        "name": "Clinique CMCM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.9485508,
+          -13.8581524
+        ]
+      },
+      "id": "node/9869252918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10024289519",
+        "amenity": "hospital",
+        "name": "Hôpital lutherien Dr Stanley Quanbeck",
+        "operator": "FLM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5169045,
+          -24.3515642
+        ]
+      },
+      "id": "node/10024289519"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10743697199",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD Ampanihy",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7463013,
+          -24.6979246
+        ]
+      },
+      "id": "node/10743697199"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10781899408",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "CHRD II Tsihombe",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.4872769,
+          -25.3161122
+        ]
+      },
+      "id": "node/10781899408"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10820048598",
+        "addr:city": "Mahajanga",
+        "addr:postcode": "401",
+        "addr:street": "Route de Mahavoky",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "echographie;general;gynaecology;surgery;community;palliative",
+        "name": "CLINIQUE MEDICO-CHIRURGICALE MITSINJO",
+        "opening_hours": "24/7",
+        "operator": "hôpital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3164311,
+          -15.7038994
+        ]
+      },
+      "id": "node/10820048598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11004255102",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRR",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence Régionale de Morondava",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.2985159,
+          -20.2986126
+        ]
+      },
+      "id": "node/11004255102"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11012358115",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/H%C3%B4pital_d%27Ikongo.jpg",
+        "name": "Centre Hospitalier de District Niveau II Ikongo",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4417892,
+          -21.8775117
+        ]
+      },
+      "id": "node/11012358115"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11020539696",
+        "amenity": "hospital",
+        "health_facility:MG": "CHRD",
+        "healthcare": "hospital",
+        "name": "Centre Hospitalier de Référence de District Andranomanelatra",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1060558,
+          -19.7838783
+        ]
+      },
+      "id": "node/11020539696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11109446806",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3551166,
+          -21.2135442
+        ]
+      },
+      "id": "node/11109446806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11166301952",
+        "amenity": "hospital",
+        "name": "Centre de Diagnostic Neuro Psycho"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5637087,
+          -18.8784535
+        ]
+      },
+      "id": "node/11166301952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11439411271",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "HOMI Tana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5307082,
+          -18.900769
+        ]
+      },
+      "id": "node/11439411271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11491535952",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hopitaly Ambovo",
+        "name:en": "ONG Mobile Hilfe Madagaskar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4344793,
+          -18.836915
+        ]
+      },
+      "id": "node/11491535952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11765699069",
+        "amenity": "hospital",
+        "name:fr": "CSB I ANTAVY NORD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.5174688,
+          -25.49828
+        ]
+      },
+      "id": "node/11765699069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11837454548",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique NOA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4911266,
+          -18.8875366
+        ]
+      },
+      "id": "node/11837454548"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11837510619",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique La Sérénité"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5217219,
+          -18.9305963
+        ]
+      },
+      "id": "node/11837510619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11837511893",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Imaho"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5515778,
+          -18.8707123
+        ]
+      },
+      "id": "node/11837511893"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11837524845",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Médicale Mahefa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5038647,
+          -18.9353387
+        ]
+      },
+      "id": "node/11837524845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840225929",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Saint Thomas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5305752,
+          -18.9120991
+        ]
+      },
+      "id": "node/11840225929"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840426698",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique FANANTENANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4764545,
+          -18.902901
+        ]
+      },
+      "id": "node/11840426698"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840427445",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5368254,
+          -18.890586
+        ]
+      },
+      "id": "node/11840427445"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840449056",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Gileada Santé au Naturel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5328551,
+          -18.9024824
+        ]
+      },
+      "id": "node/11840449056"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840449077",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CLINIQUE HANITRA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5856933,
+          -18.9190445
+        ]
+      },
+      "id": "node/11840449077"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840455296",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique des soeurs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5238389,
+          -18.8966711
+        ]
+      },
+      "id": "node/11840455296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542806",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Partenaire AROVY (Clinic Ankadifotsy)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5267795,
+          -18.8966548
+        ]
+      },
+      "id": "node/11840542806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542807",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Dentaire Adventiste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5630529,
+          -18.8888217
+        ]
+      },
+      "id": "node/11840542807"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542808",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dispensaire et Maternité Mahatsara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5905244,
+          -18.8843276
+        ]
+      },
+      "id": "node/11840542808"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542809",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Aina, orthoptie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5384691,
+          -18.9088374
+        ]
+      },
+      "id": "node/11840542809"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542810",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ivokoloaina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4745973,
+          -18.9302283
+        ]
+      },
+      "id": "node/11840542810"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542811",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSB II Alasora"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5677307,
+          -18.9555885
+        ]
+      },
+      "id": "node/11840542811"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542812",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSB II Ampangabe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4003635,
+          -18.8655451
+        ]
+      },
+      "id": "node/11840542812"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840542813",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSB II Ambatomanga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.21179,
+          -18.8256444
+        ]
+      },
+      "id": "node/11840542813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552332",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Medical Coliseum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5434272,
+          -18.8715995
+        ]
+      },
+      "id": "node/11840552332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552333",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médical Ambohijatovo CeMA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5280084,
+          -18.9114472
+        ]
+      },
+      "id": "node/11840552333"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552334",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médical de Tsiazotafo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5270169,
+          -18.9037253
+        ]
+      },
+      "id": "node/11840552334"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552335",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre médical de Diagnostiques et d'Urgences"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5406682,
+          -18.9095536
+        ]
+      },
+      "id": "node/11840552335"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552336",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médical Ma Vie Ma Santé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5318217,
+          -18.8730606
+        ]
+      },
+      "id": "node/11840552336"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552337",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médical Claym"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5375065,
+          -18.914981
+        ]
+      },
+      "id": "node/11840552337"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552338",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "cabinet du docteur Gilbert RAKOTONIRINA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5529414,
+          -18.8309653
+        ]
+      },
+      "id": "node/11840552338"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840552339",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "FUNHECE | Antanimena"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5188047,
+          -18.8975108
+        ]
+      },
+      "id": "node/11840552339"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727849",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médical SAINT GODEFROI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4922678,
+          -18.8329276
+        ]
+      },
+      "id": "node/11840727849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727850",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Espace Santé Saint Michel II"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.509328,
+          -18.9093671
+        ]
+      },
+      "id": "node/11840727850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727851",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Smart Medical"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5121644,
+          -18.9285312
+        ]
+      },
+      "id": "node/11840727851"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727852",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Institut Pasteur de Madagascar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.546443,
+          -18.9023611
+        ]
+      },
+      "id": "node/11840727852"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727853",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "AROVY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.532232,
+          -18.9221021
+        ]
+      },
+      "id": "node/11840727853"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727854",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Medical Andrilalaina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5446107,
+          -18.9058714
+        ]
+      },
+      "id": "node/11840727854"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727855",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medical Center HE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5321698,
+          -18.8727727
+        ]
+      },
+      "id": "node/11840727855"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727856",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Cabinet Medical NOHAVY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5832219,
+          -18.902377
+        ]
+      },
+      "id": "node/11840727856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727857",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dispensaire AMCM ECAR Analamahitsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5449288,
+          -18.8720028
+        ]
+      },
+      "id": "node/11840727857"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727858",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre Médical et Maternité Mimosa (C3M)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5477464,
+          -18.875446
+        ]
+      },
+      "id": "node/11840727858"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727859",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "FUNHECE | Ambohibao"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4758479,
+          -18.8464918
+        ]
+      },
+      "id": "node/11840727859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727860",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre medical Aina: Docteur fabrice . Sage femme Niaina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5373161,
+          -18.8887583
+        ]
+      },
+      "id": "node/11840727860"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727861",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Cabinet Médical Gynécologie et Pédiatrie 67 Ha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5079387,
+          -18.9081621
+        ]
+      },
+      "id": "node/11840727861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727862",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hôpital Joseph Ravoahangy Andrianavalona",
+        "name:etymology:wikidata": "Q31361889"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5189975,
+          -18.9193931
+        ]
+      },
+      "id": "node/11840727862"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727863",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Maison de La Charité Tongarivo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5301743,
+          -18.967084
+        ]
+      },
+      "id": "node/11840727863"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727864",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Pavillon Sainte Fleur",
+        "name:etymology:wikidata": "Q2239586"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5178824,
+          -18.919723
+        ]
+      },
+      "id": "node/11840727864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727865",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre d'Imagerie Médicale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5185157,
+          -18.9193367
+        ]
+      },
+      "id": "node/11840727865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727866",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre de Neurologie d'Antananarivo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5377971,
+          -18.9095031
+        ]
+      },
+      "id": "node/11840727866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727867",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Polyclinique Behoririka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5240015,
+          -18.9007839
+        ]
+      },
+      "id": "node/11840727867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840727868",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CMA HOSPITAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5192118,
+          -18.9220026
+        ]
+      },
+      "id": "node/11840727868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744369",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CHUGOB Centre Hopital Befelatanana Gynecology Obstetric"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5229816,
+          -18.9193443
+        ]
+      },
+      "id": "node/11840744369"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744370",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Espace médical Ambohibao"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4767015,
+          -18.8474202
+        ]
+      },
+      "id": "node/11840744370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744371",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Institut Médical de Madagascar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5181065,
+          -18.9184627
+        ]
+      },
+      "id": "node/11840744371"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744372",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ambohipiadanana, Masera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5379226,
+          -19.0386416
+        ]
+      },
+      "id": "node/11840744372"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744373",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Cabinet d'accouchement & Échographie Fi Salohy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5137881,
+          -18.9054199
+        ]
+      },
+      "id": "node/11840744373"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744374",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Isalama Ampitatafika"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4751153,
+          -18.9375736
+        ]
+      },
+      "id": "node/11840744374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744375",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Siége De l'AM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5369968,
+          -18.9293989
+        ]
+      },
+      "id": "node/11840744375"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744376",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sage-femme Miora"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5051931,
+          -18.9339295
+        ]
+      },
+      "id": "node/11840744376"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840744377",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "IFIRP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5236176,
+          -18.9196677
+        ]
+      },
+      "id": "node/11840744377"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840872512",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Caam-PMI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5601153,
+          -18.8962481
+        ]
+      },
+      "id": "node/11840872512"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840872513",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centre medical saint joseph"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5003139,
+          -18.8727409
+        ]
+      },
+      "id": "node/11840872513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840872514",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Telemedicine Center_ PanAftican e-Netework"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5180904,
+          -18.9184627
+        ]
+      },
+      "id": "node/11840872514"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840872515",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Toby Betesda Ambohibao"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4756633,
+          -18.8507908
+        ]
+      },
+      "id": "node/11840872515"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11840872516",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "ECAR-ST JEAN DE DIEU-CHP Saint Benoit Menni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3339025,
+          -18.9702331
+        ]
+      },
+      "id": "node/11840872516"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11903157769",
+        "amenity": "hospital",
+        "name:fr": "CSB2 Ambodibonara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5160038,
+          -20.3188375
+        ]
+      },
+      "id": "node/11903157769"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11941860520",
+        "amenity": "hospital",
+        "name": "Centre de Santé de Base II Maternité"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5175273,
+          -18.903245
+        ]
+      },
+      "id": "node/11941860520"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11955337769",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1372425,
+          -24.8018215
+        ]
+      },
+      "id": "node/11955337769"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11980742970",
+        "amenity": "hospital",
+        "name:fr": "CSB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5057184,
+          -23.4370618
+        ]
+      },
+      "id": "node/11980742970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12231789859",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CSB II RANOMAFANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.455056,
+          -21.2581501
+        ]
+      },
+      "id": "node/12231789859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12595093801",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5288,
+          -18.919463
+        ]
+      },
+      "id": "node/12595093801"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12724964551",
+        "addr:city": "Fenerive Est",
+        "addr:postcode": "509",
+        "addr:street": "Andranolava",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "pharmacology",
+        "name": "Pharmacie Soantsika"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4071316,
+          -17.3815986
+        ]
+      },
+      "id": "node/12724964551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12969116097",
+        "amenity": "hospital",
+        "name": "Hôpital manarapenitra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.4142301,
+          -22.5591403
+        ]
+      },
+      "id": "node/12969116097"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13385819723",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "INFIRMERIE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.808509,
+          -14.2219726
+        ]
+      },
+      "id": "node/13385819723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470310887",
+        "addr:city": "Fianarantsoa",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "salle de conference",
+        "opening_hours": "non precisé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0865506,
+          -21.443512
+        ]
+      },
+      "id": "node/13470310887"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470310888",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "pharmacien",
+        "name": "nouveau batiment pharmacie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0870946,
+          -21.4436738
+        ]
+      },
+      "id": "node/13470310888"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470357879",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0862717,
+          -21.4443824
+        ]
+      },
+      "id": "node/13470357879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470359483",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "orthopaedics",
+        "name": "Département chirugical"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0872244,
+          -21.4437423
+        ]
+      },
+      "id": "node/13470359483"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470374415",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "cardiology",
+        "name": "Médecine interne et cartiologue(5)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.086822,
+          -21.4435835
+        ]
+      },
+      "id": "node/13470374415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470379997",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Pédiatrice, Ravitsara(6), Cipres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0868682,
+          -21.4440429
+        ]
+      },
+      "id": "node/13470379997"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470382308",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "place de centenaire"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0871117,
+          -21.444687
+        ]
+      },
+      "id": "node/13470382308"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470387556",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Pédiatrie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0867158,
+          -21.4445732
+        ]
+      },
+      "id": "node/13470387556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470388287",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.086497,
+          -21.444003
+        ]
+      },
+      "id": "node/13470388287"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470388454",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Centrale electrique"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0869315,
+          -21.444712
+        ]
+      },
+      "id": "node/13470388454"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470407510",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ravitsara(1)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0871557,
+          -21.4451711
+        ]
+      },
+      "id": "node/13470407510"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470411011",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Atelier Regional de Maintenance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0873127,
+          -21.4453505
+        ]
+      },
+      "id": "node/13470411011"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470420805",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "addr:street": "Route de l'Hôpital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Institue de formation de paramédicaux"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0867861,
+          -21.4451773
+        ]
+      },
+      "id": "node/13470420805"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470462321",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Morgue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.086059,
+          -21.4459313
+        ]
+      },
+      "id": "node/13470462321"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470491003",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "acouchement",
+        "name": "Maternité"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0855926,
+          -21.4447852
+        ]
+      },
+      "id": "node/13470491003"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470529619",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Service Pneumologie Phtisiologie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0844047,
+          -21.4446934
+        ]
+      },
+      "id": "node/13470529619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470547507",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Services Maladies Infectieuses"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0849801,
+          -21.4448357
+        ]
+      },
+      "id": "node/13470547507"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470560258",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Buanderie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0842838,
+          -21.4442924
+        ]
+      },
+      "id": "node/13470560258"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470592263",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "service Imagerie médical ( rez-de-chassée)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.085852,
+          -21.4442866
+        ]
+      },
+      "id": "node/13470592263"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470654393",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Service Appareillage et rééduction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0860036,
+          -21.4440913
+        ]
+      },
+      "id": "node/13470654393"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470666147",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Service gynécologie et obstétrique( 2éme étage)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0857731,
+          -21.4440797
+        ]
+      },
+      "id": "node/13470666147"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470717761",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Transfusion sanguine"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0880825,
+          -21.4443732
+        ]
+      },
+      "id": "node/13470717761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13470731877",
+        "addr:city": "Fianarantsoa tambohobe",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Département chirigical ( Réanimation, bloc opératiore, Traumatologie, chirugie viscérale, ORL, ATU)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.087537,
+          -21.4441902
+        ]
+      },
+      "id": "node/13470731877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473163928",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "addr:street": "Route 3D vers CHU",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "directeur d'établissement, porte 03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1100976,
+          -21.4618893
+        ]
+      },
+      "id": "node/13473163928"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473189948",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "addr:street": "Route 3D vers CHU",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Service logistique et patrimoine, port 01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1100977,
+          -21.4617123
+        ]
+      },
+      "id": "node/13473189948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473191902",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "toillette, port 02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1101139,
+          -21.4617687
+        ]
+      },
+      "id": "node/13473191902"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473195260",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Adjoint au directeur charge des affaires technique, port 05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1099865,
+          -21.4620526
+        ]
+      },
+      "id": "node/13473195260"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473230693",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "addr:street": "Route 3D vers CHU",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "srvice de personnelle et courrier, port 04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1103805,
+          -21.4619944
+        ]
+      },
+      "id": "node/13473230693"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473247644",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "addr:street": "Route 3D vers CHU",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Adjoint au directeur charge des affaires administratives et financiaires, port 06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1102582,
+          -21.4622244
+        ]
+      },
+      "id": "node/13473247644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13473251461",
+        "addr:city": "Fianarantsoa Andrainjato",
+        "addr:postcode": "301",
+        "addr:street": "Route 3D vers CHU",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "magasin, port 08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.1099567,
+          -21.4621638
+        ]
+      },
+      "id": "node/13473251461"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13496096598",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CHRD Ambohimangakely"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.586417,
+          -18.90041
+        ]
+      },
+      "id": "node/13496096598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13684640901",
+        "amenity": "hospital",
+        "name:fr": "CSB Mahatsinjo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4535611,
+          -22.8183097
+        ]
+      },
+      "id": "node/13684640901"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13787237619",
+        "addr:city": "Ambanja",
+        "addr:postcode": "203",
+        "addr:street": "Ankatafahely",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;paediatrics;surgery",
+        "name": "CHRD",
+        "operator": "publique",
+        "operator:type": "public",
+        "wheelchair": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4509646,
+          -13.6735603
+        ]
+      },
+      "id": "node/13787237619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13787301448",
+        "addr:city": "Ambanja",
+        "addr:postcode": "203",
+        "addr:street": "Tanambao mission",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;paediatrics;radiology;surgery",
+        "name": "Clinique St.Damien",
+        "operator": "privé",
+        "operator:type": "private",
+        "wheelchair": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4535334,
+          -13.6721404
+        ]
+      },
+      "id": "node/13787301448"
+    }
+  ]
+}

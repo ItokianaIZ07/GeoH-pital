@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôpital le plus proche</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-routing-machine/3.2.12/leaflet-routing-machine.min.css" />
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <div id="loader" class="loader-overlay">
+        <div class="spinner"></div>
+        <div class="loader-text">Recherche de l'hôpital le plus proche...</div>
+    </div>
+
+    <div class="main-container">
+        <div id="map"></div>
+
+        <aside class="control-panel" aria-label="Panneau de contrôle">
+            <div class="panel-header">
+                <div>
+                    <h2 class="panel-title">Panneau d'itinéraire</h2>
+                    <p class="panel-subtitle">Suivez votre trajet vers l'hôpital le plus proche</p>
+                </div>
+                <div class="panel-badge">+</div>
+            </div>
+
+            <div class="panel-card">
+                <h3 class="panel-card-title">Ma position</h3>
+
+                <div class="input-group">
+                    <label for="latitude">Latitude</label>
+                    <input type="number" id="latitude" step="any" placeholder="-18.98623">
+                </div>
+
+                <div class="input-group">
+                    <label for="longitude">Longitude</label>
+                    <input type="number" id="longitude" step="any" placeholder="47.53259">
+                </div>
+
+                <button type="button" id="btn-change-position" class="btn-update">
+                    Changer de position
+                </button>
+            </div>
+
+            <div class="panel-footer">
+                <div class="panel-footer-title">Hôpitaux autour de vous</div>
+                <div id="hospital-list" class="hospital-list"></div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="../static/js/leaflet.js"></script>
+    <script src="../static/js/leaflet-route-machine.min.js"></script>
+    <script src="../static/js/script.js" defer></script>
+</body>
+</html>
